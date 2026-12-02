@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Django
+# NOTE: db.sqlite3 is committed on purpose so the demo has sample data.
+# Add "db.sqlite3" below if you want to ignore the database.
+staticfiles/
+media/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Bundled Windows Python (never commit these)
+python.exe
+python*.dll
+*.dll
+python*.zip
+Lib/
+Scripts/
